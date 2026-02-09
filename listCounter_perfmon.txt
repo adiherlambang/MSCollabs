@@ -1,0 +1,20 @@
+{
+    'Name': {
+        '_value_1': 'Number of Replicates Created and State of Replication'
+    },
+    'MultiInstance': True,
+    'ArrayOfCounter': {
+        'item': [
+            {
+                'Name': {
+                    '_value_1': 'Number of Replicates Created'
+                }
+            },
+            {
+                'Name': {
+                    '_value_1': 'Replicate_State'
+                }
+            }
+        ]
+    }
+}
